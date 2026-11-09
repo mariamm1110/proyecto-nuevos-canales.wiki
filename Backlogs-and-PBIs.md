@@ -30,11 +30,6 @@ The source documentation includes a work item snapshot filtered to a single cont
 | Develop-Done | 45 |
 | In Progress | 2 |
 
-**In Progress Work Items:**
-
-- PBI 124149.
-- PBI 124879.
-
 These totals describe the contributor-specific snapshot, not the complete backlog of the Nuevos Canales initiative.
 
 
@@ -96,29 +91,9 @@ For academic tracking, GitHub Projects can represent activities using the follow
 
 This workflow is a proposed GitHub Projects configuration and is not necessarily identical to the operational Azure DevOps workflow.
 
-## Recommended Tracking Fields
-
-| Field | Purpose |
-|---|---|
-| Title | Describes the work item |
-| Status | Tracks current progress |
-| Sprint | Identifies the associated iteration |
-| Work Item Type | User Story or Technical Enabler |
-| Azure DevOps ID | Maintains traceability |
-| Workstream | Identifies the functional or technical area |
-| Evidence | References available validation or implementation artifacts |
-
 ## Traceability
 
 Each GitHub Project item should reference the original Azure DevOps work item ID.
-
-Where authorized, additional evidence may be linked, including:
-
-- Pull requests.
-- Technical documentation.
-- Test results.
-- Design references.
-- Acceptance evidence.
 
 No evidence should be marked as completed unless it can be verified.
 
